@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Rain Escape</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --text-color: #333;
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-color);
+        }
+
+        main {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .content-card {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        h2::before {
+            content: '';
+            display: inline-block;
+            width: 8px;
+            height: 20px;
+            background-color: var(--accent-color);
+            margin-right: 12px;
+            border-radius: 4px;
+        }
+
+        p {
+            margin: 0 0 15px 0;
+            text-align: justify;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            .content-card {
+                padding: 20px;
+            }
+            .nav-links {
+                display: none; /* Hide links on mobile for true one-screen feel or use a burger */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">RAIN ESCAPE</div>
+            <ul class="nav-links">
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="content-card">
+            <h1>Privacy Policy</h1>
+
+            <section id="overview">
+                <h2>1. Overview</h2>
+                <p>Rain Escape is an offline arcade game. We value your privacy and aim to be transparent about our data practices.</p>
+            </section>
+
+            <section>
+                <h2>2. Data Collection</h2>
+                <p>We do <strong>NOT</strong> collect, store, or share any personal information. The game operates entirely offline.</p>
+            </section>
+
+            <section>
+                <h2>3. Local Storage</h2>
+                <p>Your high scores and game settings (vibration preferences) are stored locally on your device using <code>SharedPreferences</code>. This data remains on your device and is not transmitted to any servers.</p>
+            </section>
+
+            <section>
+                <h2>4. Permissions</h2>
+                <p>The app requests the <code>VIBRATE</code> permission to provide haptic feedback during gameplay. No other sensitive permissions are required.</p>
+            </section>
+
+            <section>
+                <h2>5. Third-Party Services</h2>
+                <p>The current version of Rain Escape does not use any third-party analytics or advertising SDKs.</p>
+            </section>
+
+            <section>
+                <h2>6. Future Updates</h2>
+                <p>If future versions include ads or online features, this policy will be updated accordingly.</p>
+            </section>
+
+            <section id="contact">
+                <h2>7. Contact</h2>
+                <p>If you have any questions, please contact the developer through the app store listing.</p>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2023 Rain Escape. All rights reserved.
+    </footer>
+
+</body>
+</html>
